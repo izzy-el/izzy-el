@@ -1,4 +1,4 @@
-<h1 align="left">Hi, I'm Izael 👋</h1>
+<h1 align="left">Hi, I'm Izzy 👋</h1>
 
 **Software Engineer**
 

@@ -1,82 +1,79 @@
-<h1 align="left">Hey 👋 I am Izael!</h1>
+<h1 align="left">Hi, I'm Izael 👋</h1>
 
-###
+**Software Engineer**
 
-<p align="left">“Just because something doesn’t do what you planned it to do doesn’t mean it’s useless.” – Thomas Edison</p>
+I build backend, cloud, and web solutions with a focus on reliable systems and practical software engineering.
 
-###
-
-<h2 align="left">About me</h2>
-
-###
-
-<p align="left">🌎 Brazilian 🇧🇷<br>🏦 Software Engineer<br>👨‍🎓 Bachelor on Information Systems<br>🔬 Former Undergraduate Student Researcher - Data Visualization and Oil Engineering Field<br>👨‍💼 Former Member Junior Enterprise<br>🤖 FIRST Robotics Alumni - 2018/2019</p>
-
-###
-
-<h2 align="center">By the way, I use...</h2>
-
-###
+## What I'm working with
 
 <p align="center">
-    <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=nix,neovim,emacs,linux,latex" />
-    </a>
+  <img
+    src="https://skillicons.dev/icons?i=aws,cs,dotnet,dynamodb,git,postgres,js,react"
+    alt="AWS, C#, .NET, DynamoDB, Git, PostgreSQL, JavaScript, and React"
+  />
 </p>
 
-###
+## Experience
 
-<h2 align="center">Currently working with...</h2>
+- Software Engineering
+- Cloud services and distributed systems
+- Financial industry
+- .NET and C#
+- PostgreSQL and DynamoDB
+- JavaScript/TypeScript and React
+- Information Systems research focused on data visualization
+- Oil engineering data and visualization projects
 
-###
+## Previously worked with
 
 <p align="center">
-    <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=aws,cs,dotnet,dynamodb,git,postgres,js,react" />
-    </a>
+  <img
+    src="https://skillicons.dev/icons?i=java,spring,rabbitmq,python,docker,kubernetes"
+    alt="Java, Spring, RabbitMQ, Python, Docker, and Kubernetes"
+  />
 </p>
 
-###
-
-<h2 align="center">I have also worked with...</h2>
-
-###
+## Tools I enjoy
 
 <p align="center">
-    <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=java,spring,rabbitmq,python,docker,kubernetes" />
-    </a>
+  <img
+    src="https://skillicons.dev/icons?i=nix,neovim,linux,latex"
+    alt="Nix, Neovim, Linux, and LaTeX"
+  />
 </p>
 
-###
+## Earlier experience
 
-<h2 align="center">It has been a good while but...</h2>
+C, HTML, CSS, Dart, Flutter, and MySQL.
 
-###
+## Contact
 
-<p align="center">
-    <a href="https://skillicons.dev">
-        <img src="https://skillicons.dev/icons?i=c,html,css,dart,flutter,mysql" />
-    </a>
+<p align="left">
+  <a href="https://www.linkedin.com/in/izaelsouza">
+    <img
+      src="https://skillicons.dev/icons?i=linkedin"
+      alt="LinkedIn"
+      width="48"
+      height="48"
+    />
+  </a>
+  <a href="https://stackoverflow.com/users/12772701/izael-souza">
+    <img
+      src="https://skillicons.dev/icons?i=stackoverflow"
+      alt="Stack Overflow"
+      width="48"
+      height="48"
+    />
+  </a>
 </p>
 
-###
-
-<h2 align="center">Social</h2>
-
-###
+---
 
 <p align="center">
-    <a href="https://linkedin.com/in/izaelsouza">
-        <img src="https://skillicons.dev/icons?i=linkedin" />
-    </a>
-    <a href="https://stackoverflow.com/users/12772701/izael-souza">
-        <img src="https://skillicons.dev/icons?i=stackoverflow" />
-    </a>
-<p align="center">
-
-###
-
-[![An image of @jvizael's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/jvizael)](https://holopin.io/@jvizael)
-
-###
+  <a href="https://holopin.io/@jvizael">
+    <img
+      src="https://holopin.me/jvizael"
+      alt="Izael's Holopin badges"
+    />
+  </a>
+</p>
